@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="HARIN TANDEL(24CP434)">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DISPLAY</title>
+</head>
+<body>
+    <h1 style="text-align: center;">USER DATA</h1><hr>
+    <script>
+        const parmas=new URLSearchParams(window.location.search);
+        document.write("<br><b>FIRST NAME:</b>"+parmas.get("fname")+"<br><br>")
+        document.write("<br><b>LAST NAME:</b>"+parmas.get("lname")+"<br><br>")
+        document.write("<br><b>BIRTH-DATE:</b>"+parmas.get("birth")+"<br><br>")
+        document.write("<br><b>GENDER:</b>"+parmas.get("gender")+"<br><br>")
+        const subjects=parmas.getAll("subject");
+        document.write("<br><b>SUBJECT:</b>"+subjects.join(",")+"<br><br>")
+    </script>
+</body>
+</html>

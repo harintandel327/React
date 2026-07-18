@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="HARIN TANDEL(24CP434)">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REGISTRATION FORM</title>
+    <style>
+        body
+        {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: skyblue;
+        }
+        .form
+        {
+            border: 1px solid black;
+            border-radius: 10px;
+            width: 50%;
+            height: 90%;
+            padding: 15px;
+            background-color: beige;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%,-50%);
+        }
+    </style>
+</head>
+<body>
+    <form class="form" action="display.html" method="get" autocomplete="on" target="_iframe">
+        <h1 style="text-align: center;font-family: 'Times New Roman', Times, serif;color: crimson;">REGISTRATION FORM</h1><hr>
+        <h3 style="padding: 15px;">
+            FIRST NAME:<br>
+            <input type="text" name="fname"><br><br>
+            LAST NAME:<br>
+            <input type="text" name="lname"><br><br>
+            BIRTH-DATE:
+            <input type="date" name="birth"><br><br>
+            GENDER:
+            <input type="radio" name="gender" value="MALE">MALE &nbsp;&nbsp;
+            <input type="radio" name="gender" value="FEMALE">FEMALE &nbsp;&nbsp;
+            <input type="radio" name="gender" value="OTHER">OTHER &nbsp;&nbsp;
+            <br><br>
+            SUBJECTS:<br><br>
+            <input type="checkbox" name="subject" value="COMPUTER ORGANIZATION">COMPUTER ORGANIZATION<br><br>
+            <input type="checkbox" name="subject" value="MACHINE LEARNING">MACHINE LEARNING<br><br>
+            <input type="checkbox" name="subject" value="PYTHON PROGRAMMING">PYTHON PROGRAMMING<br><br>
+            <input type="checkbox" name="subject" value="OBJECT ORIENTED PROGRAMMING">OBJECT ORIENTED PROGRAMMING<br><br>
+            <input type="checkbox" name="subject" value="DATA STRUCTURES">DATA STRUCTURES<br><br>
+            <input type="checkbox" name="subject" value="WEB DEVELOPING">WEB DEVELOPING<br><br>
+            <input type="submit" value="SUBMIT">&nbsp;&nbsp;
+            <input type="reset" value="RESET">
+        </h3>
+    </form>
+</body>
+</html>
