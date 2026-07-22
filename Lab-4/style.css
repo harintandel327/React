@@ -1,0 +1,81 @@
+body,html{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: rgb(208, 65, 65);
+    color: black;
+    text-transform: uppercase;
+    margin: 1cm;font-weight: bold;
+}
+h1{
+    font-size: 150%;
+    font-family:'Times New Roman', Times, serif;
+    background-color: aliceblue;
+    text-align: center;
+    border-radius: 10px;
+    margin: 10px;
+    padding: 20px;
+}
+h2{
+    font-size: 150%;
+    font-family: 'Times New Roman', Times, serif;
+    background-color:gainsboro;
+    text-align: center;
+    border-radius: 10px;
+    margin: 5px;
+    padding: 10px;
+}
+.menu{
+    display: flex;
+    border-radius: 10px;
+    font-size: 150%;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: azure;
+    justify-content: space-evenly;
+    letter-spacing: 1px;
+    margin: 10px;
+    padding: 20px;
+}
+.menu a:hover{
+    background-color:black ;
+    border-radius: 10%;
+    color: aliceblue;
+    padding: 10px;
+}
+table,th,tr,td{
+    border: 2px solid black;
+}
+table{
+    font-size: 150%;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: ghostwhite;
+    margin-top: 20px;
+    width: 80%;
+    text-align: center;
+    font-weight: bold;
+}
+#sty{
+    font-size: 140%;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: mintcream;
+    display: flex;
+    margin: 25px;
+    padding: 15px;
+    border-radius: 10px;
+}
+#parg{
+    width: 70%;
+    border-right: 5px solid black;
+    padding: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+#list{
+    width: 30%;
+    padding: 20px;
+    font-size: x-large;
+    letter-spacing: 2px;
+}
+li{
+    border-top: 2px solid black;
+    border-right: 2px solid black;
+    list-style: circle;
+}
